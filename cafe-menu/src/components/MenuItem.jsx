@@ -1,4 +1,7 @@
+import { Link } from "react-router";
+
 export default function MenuItem({
+    id,
     name,
     description,
     price,
@@ -38,6 +41,10 @@ export default function MenuItem({
                     Remove
                 </button>
             )}
+
+            <div>
+                <Link to={`/menu/${id}`}>View Details</Link>
+            </div>
         </div>
     );
 }
